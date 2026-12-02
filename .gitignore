@@ -1,0 +1,9 @@
+*.pbix.tmp
+~$*
+*.csv
+*.xlsx
+*.bak
+.DS_Store
+Thumbs.db
+.env
+*.log
